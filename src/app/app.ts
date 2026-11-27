@@ -1,8 +1,8 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { DashboardComp } from './features/dashboard-comp/dashboard-comp';
 
 @Component({
-  imports: [RouterOutlet],
+  imports: [DashboardComp],
   selector: 'app-root',
   styleUrl: './app.scss',
   templateUrl: './app.html',

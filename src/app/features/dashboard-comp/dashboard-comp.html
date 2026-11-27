@@ -1,0 +1,40 @@
+
+<div class="dashboard">
+
+  <h1>Customer Support Dashboard</h1>
+
+  <h3>Incoming Calls</h3>
+
+  @if (incomingCalls$ | async; as calls) {
+
+    @if (calls.length > 0) {
+
+      @for (call of calls; track call.callId) {
+
+        <div class="call-card">
+
+          <h3>{{ call.customerName }}</h3>
+
+          <p>Phone: {{ call.phone }}</p>
+
+          <p>Customer ID: {{ call.customerId }}</p>
+
+          <p>Email: {{ call.email }}</p>
+
+          <span class="status">
+            {{ call.status }}
+          </span>
+
+        </div>
+
+      }
+
+    } @else {
+
+      <p>No incoming calls currently.</p>
+
+    }
+
+  }
+
+</div>

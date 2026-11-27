@@ -1,0 +1,60 @@
+
+<div class="call-dialog">
+
+  <div class="call-header">
+    <span class="call-indicator"></span>
+    <h2>Incoming Call</h2>
+  </div>
+
+  <div class="customer-info">
+
+    <div class="avatar">
+      {{ data.customerName.charAt(0) }}
+    </div>
+
+    <h1>{{ data.customerName }}</h1>
+
+    <p class="phone">{{ data.phone }}</p>
+
+    <div class="customer-details">
+      <p>
+        <strong>Customer ID:</strong>
+        {{ data.customerId || 'N/A' }}
+      </p>
+
+      <p>
+        <strong>Email:</strong>
+        {{ data.email || 'N/A' }}
+      </p>
+
+      <p>
+        <strong>Call ID:</strong>
+        {{ data.callId }}
+      </p>
+    </div>
+
+  </div>
+
+  <div class="call-actions">
+
+    <button
+      class="accept-btn"
+      (click)="acceptCall()">
+
+      <span>☎</span>
+      Accept
+
+    </button>
+
+    <button
+      class="reject-btn"
+      (click)="rejectCall()">
+
+      <span>✕</span>
+      Reject
+
+    </button>
+
+  </div>
+
+</div>
